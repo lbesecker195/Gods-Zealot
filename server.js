@@ -176,6 +176,13 @@ const server = http.createServer((req, res) => {
     return notFound(req, res);
   }
 
+  // Health checks arrive by loopback or bare IP, never by canonical name, so
+  // they answer before canonicalization gets a chance to redirect them away.
+  if (pathname === '/health') {
+    res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
+    return res.end(req.method === 'HEAD' ? undefined : 'ok\n');
+  }
+
   // Canonicalize before serving, so the document has exactly one address.
   if (CANONICAL_HOST) {
     const host = String(req.headers.host || '').split(':')[0].toLowerCase();
@@ -197,9 +204,6 @@ const server = http.createServer((req, res) => {
       return send(req, res, doc.robots, { cache: 'public, max-age=86400' });
     case '/sitemap.xml':
       return send(req, res, doc.sitemap, { cache: 'public, max-age=86400' });
-    case '/healthz':
-      res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
-      return res.end(req.method === 'HEAD' ? undefined : 'ok\n');
     default:
       return notFound(req, res);
   }
