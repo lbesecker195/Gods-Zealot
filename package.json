@@ -1,0 +1,16 @@
+{
+  "name": "godszealot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static host for God's Binding Contract at godszealot.com",
+  "license": "Apache-2.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
