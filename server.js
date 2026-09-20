@@ -178,7 +178,7 @@ const server = http.createServer((req, res) => {
 
   // Health checks arrive by loopback or bare IP, never by canonical name, so
   // they answer before canonicalization gets a chance to redirect them away.
-  if (pathname === '/healthz') {
+  if (pathname === '/health') {
     res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
     return res.end(req.method === 'HEAD' ? undefined : 'ok\n');
   }

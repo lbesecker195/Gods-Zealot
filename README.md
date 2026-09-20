@@ -42,7 +42,7 @@ scheme the host cannot answer.
 | `/favicon.ico` | The page's star, decoded from its own `<link>` data URI       |
 | `/robots.txt`  | Generated, pointing at the sitemap                            |
 | `/sitemap.xml` | Generated, one entry: the [contract at root](https://godszealot.com/) |
-| `/healthz`     | `ok`                                                          |
+| `/health`      | `ok`                                                          |
 | anything else  | 404                                                           |
 
 ## Notes
