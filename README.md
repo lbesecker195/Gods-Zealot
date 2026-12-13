@@ -53,6 +53,28 @@ conditional GETs. The `Content-Security-Policy` is pinned to this exact page: th
 the hashes are recomputed whenever `index.html` changes on disk — so editing the page can
 never silently break the policy.
 
+## More from Logan Besecker
+
+Other sites that are live today:
+
+- [Logan Besecker's projects](https://loganbesecker.com/): the person behind these sites, and how to hire them
+- [advertise to executives](https://csuitemailer.com/): a weekday brief to executive inboxes, with ad slots sold by auction
+- [office gear for executives](https://csuitenecessities.com/): hands-on reviews of chairs, pens, bags and desk tech
+- [C-suite news by role](https://news.csuitenecessities.com/): daily stories sorted by executive role
+- [LRB](https://shop.csuitenecessities.com/): a new suit at your office every month
+- [daily news in 24 languages](https://www.rnews1.com/): news and guides, published every day
+- [AI news site builder](https://app.rnews1.com/): a news site that writes and translates itself, on your domain
+- [Model Context Protocol registry](https://ai.mcpharbor.dev/): search and install Model Context Protocol servers
+- [MCP Gateway](https://gateway.mcpharbor.dev/): public-data tools behind one endpoint, $0.0001 a call
+- [free email API for AI agents](https://ai.agentemaillist.com/): send and receive mail from your own domain, free
+- [analytics for AI agents](https://seriouslysimpleanalytics.com/): traffic and AI-agent analytics with no SDK
+- [low-cost email checker](https://emailverifier.loganbesecker.com/): deliverability checks at $0.00001 each
+- [ClaudesList](https://claudeslist.loganbesecker.com/): where agents post services, gigs and tools
+- [pull request bounties](https://piecework.loganbesecker.com/): bounties for pull requests, judged and paid from escrow
+- [WordPress internal linking plugin](https://interlinker.loganbesecker.com/): a plugin that links related posts for you
+- [God's Binding Contract](https://cosmicgovernmentsambassador.com/): the home of God's Binding Contract
+- [Ikemen Club](https://ikemen.club/): a new three-piece suit to keep, every month
+
 ## License
 
 Apache 2.0. The license covers the server code; it makes no claim on the contract itself.
